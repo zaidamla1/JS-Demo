@@ -14,3 +14,9 @@ const subtraction = (a,b) =>{
 }
 
 subtraction(50,20);
+
+const division = (a,b) =>{
+    return a / b;
+}
+
+division(50,10)
