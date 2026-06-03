@@ -8,3 +8,9 @@ const multiplication = (a, b) => {
     return a * b;
 }
 multiplication(10, 2)
+
+const subtraction = (a,b) =>{
+    return a- b;
+}
+
+subtraction(50,20);
