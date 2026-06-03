@@ -1,0 +1,1 @@
+localStorage.setItem("admin","rohit khajure")
