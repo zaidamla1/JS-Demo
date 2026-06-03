@@ -1,4 +1,4 @@
-localStorage.setItem("admin", "rohit khajure")
+localStorage.setItem("admin", "manish sharma")
 const addition = (a, b) => {
     return a + b;
 }
@@ -10,13 +10,13 @@ const multiplication = (a, b) => {
 multiplication(10, 2)
 
 const subtraction = (a,b) =>{
-    return a- b;
+    return a - b;
 }
 
-subtraction(50,20);
+subtraction(60,30);
 
 const division = (a,b) =>{
     return a / b;
 }
 
-division(50,10)
+division(5,1)
